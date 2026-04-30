@@ -7,5 +7,5 @@ __pycache__/
 !.pixi/config.toml
 
 # jupyter
-.iypnb_checkpoints/
+.ipynb_checkpoints/
 .virtual_documents/
